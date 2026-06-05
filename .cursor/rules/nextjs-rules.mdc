@@ -1,0 +1,18 @@
+---
+description: Reglas de arquitectura y estilo para TaskFlow AI con Next.js (App Router sin carpeta src)
+globs: app/**/*.{ts,tsx}, components/**/*.{ts,tsx}
+---
+# Gobernanza de Código - TaskFlow AI
+
+1. **Estructura del Proyecto**:
+   - Las rutas, layouts y páginas se manejan estrictamente dentro de la carpeta `/app` utilizando App Router.
+   - Los componentes globales reutilizables deben ir en una carpeta raíz llamada `/components`.
+
+2. **Componentes de Servidor vs Cliente**:
+   - Prioriza Server Components para la obtención de datos.
+   - Agrega la directiva `"use client"` únicamente al inicio de archivos de componentes que manejen interactividad o hooks (`useState`, `useEffect`).
+
+3. **Buenas Prácticas Técnicas**:
+   - Usa TypeScript estricto. Prohibido usar `any`.
+   - Utiliza Tailwind CSS de manera utilitaria para los estilos.
+   - Los nombres de componentes de React deben usar PascalCase (ej: `TaskCard.tsx`).
