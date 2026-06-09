@@ -1,0 +1,10 @@
+---
+description: Reglas para el flujo de desarrollo guiado por pruebas (TDD) usando Vitest
+globs: components/**/*.test.{ts,tsx}, app/**/*.test.{ts,tsx}
+---
+# Flujo TDD Obligatorio
+
+1. **Primero la Prueba**: Antes de crear o modificar cualquier componente, se debe escribir su archivo de prueba (`.test.tsx`).
+2. **Ejecución**: Corre la prueba para asegurar que falle (Red).
+3. **Código Mínimo**: Escribe la cantidad mínima de código en el componente para que la prueba pase (Green).
+4. **Refactor**: Optimiza el código manteniendo la prueba en verde.
